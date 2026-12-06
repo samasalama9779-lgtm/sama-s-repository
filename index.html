@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0">
+<!-- A-Frame Library -->
+<script src="https://aframe.io/releases/1.3.0/aframe.min.js"></script>
+<!-- AR.js Library -->
+<script src="https://raw.githack.com/AR-js-org/AR.js/master/aframe/build/aframe-ar.js"></script>
+</head>
+<body style="margin: 0px; overflow: hidden;">
+<!-- AR.js Camera Setup (turns on the webcam) -->
+<a-scene embedded arjs="sourceType: webcam; videoTexture: true; debugUIEnabled: false;">
+<!-- AR.js Marker Detection (looks for Hiro) -->
+<a-marker preset="hiro">
+<!-- A-Frame 3D Object (draws the red box) -->
+<a-box position="0 0.5 0" material="color: red;"></a-box>
+</a-marker>
+<!-- A-Frame Camera (renders the view) -->
+<a-entity camera></a-entity>
+</a-scene>
+</body>
+</html>
